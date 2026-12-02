@@ -45,3 +45,15 @@ $('#csv').onclick=()=>{let rows=[['标题','类型','品牌','原文链接','项
 $('#md').onclick=()=>download('创意收藏.md',all().filter(x=>personal[x.id]).map(x=>`## ${x.title}\n\n来源：${x.url}\n\n${x.summary}\n\n项目：${personal[x.id].folder}\n\n标签：${personal[x.id].tags}\n\n备注：${personal[x.id].note}`).join('\n\n---\n\n'),'text/markdown');$('#restore').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>10000000)throw Error('备份过大');restoreBackup(JSON.parse(await f.text()));notify('备份已合并恢复')}catch(err){notify('恢复失败：'+err.message)}finally{e.target.value=''}};
 async function init(){try{[data,logs,sources,candidates]=await Promise.all(['content','logs','sources','candidates'].map((f,i)=>fetch(i===2?'sources.json':'data/'+f+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(f+'加载失败');return r.json()})));fillFilters();let l=logs[0];$('#status').textContent=l?`最近执行：${new Date(l.time).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})} 北京时间 · ${l.status||'已执行'} · 新候选 ${l.added} 条 · 精选 ${data.length} 条`:'暂无更新记录';$('#historyBody').innerHTML=`<p>待审核候选 ${candidates.length} 条。每日目标：案例5–10、灵感5–10、趋势3–5；质量不足时不发布。</p><h3>来源配置</h3>${sources.map(s=>`<p>${link(s.url,s.name)} · ${s.enabled?'自动发现':'手动录入'} · ${esc(s.reason||'公开来源，低频访问')}</p>`).join('')}<h3>最近执行记录</h3>${logs.slice(0,15).map(l=>`<div class="log">${esc(new Date(l.time).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'}))} · 新候选 ${l.added}<br>${l.sources.map(s=>`${esc(s.name)}：${esc(s.status)}${s.error?'（'+esc(s.error)+'）':''}`).join(' / ')}</div>`).join('')}<p>本地手动更新：<code>python3 scripts/update.py</code>。远程定时需启用 GitHub Actions。</p>`;render()}catch(e){$('#status').textContent='读取数据失败：'+e.message}}
 init();
+
+// Brief inputs stay on this browser; never part of the public content database.
+const briefFields=['bBrand','bGoal','bAudience','bNeed'];
+const briefDraft=get('radar.briefDraft',{});
+for(const id of briefFields){
+ if(typeof briefDraft[id]==='string')$('#'+id).value=briefDraft[id];
+ $('#'+id).addEventListener('input',()=>{
+  try{const draft=Object.fromEntries(briefFields.map(k=>[k,$('#'+k).value]));localStorage.setItem('radar.briefDraft',JSON.stringify(draft));$('#briefSaved').textContent='Brief 已自动保存在当前浏览器 · 不上传服务器';}
+  catch{$('#briefSaved').textContent='保存失败，请复制备份Brief';}
+ });
+}
+if(location.hash==='#brief')changeView('brief');
