@@ -57,3 +57,13 @@ for(const id of briefFields){
  });
 }
 if(location.hash==='#brief')changeView('brief');
+$('#briefImport').addEventListener('change',async e=>{
+ try{
+  const file=e.target.files[0];if(!file)return;if(file.size>1000000)throw Error('文件过大');
+  const b=JSON.parse(await file.text());
+  if(b.kind!=='idea-radar-brief'||b.version!==1)throw Error('Brief格式不支持');
+  for(const id of briefFields)if(typeof b.fields?.[id]!=='string')throw Error('缺少Brief字段');
+  for(const id of briefFields){$('#'+id).value=b.fields[id];$('#'+id).dispatchEvent(new Event('input'));}
+  changeView('brief');notify('Brief 已导入并保存在当前浏览器');
+ }catch(err){notify('导入失败：'+err.message)}finally{e.target.value=''}
+});
