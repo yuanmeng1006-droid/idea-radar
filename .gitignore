@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*backup*.json
+*备份*.json
+personal.json
+.DS_Store

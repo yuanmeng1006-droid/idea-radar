@@ -1,0 +1,82 @@
+[
+  {
+    "time": "2026-12-02T06:05:20.637387+00:00",
+    "added": 0,
+    "sources": [
+      {
+        "name": "Dezeen",
+        "added": 0,
+        "status": "成功"
+      },
+      {
+        "name": "SocialBeta",
+        "added": 0,
+        "status": "成功"
+      }
+    ],
+    "status": "成功",
+    "targets": {
+      "案例": "5–10",
+      "灵感": "5–10",
+      "趋势": "3–5"
+    },
+    "note": "采集进入候选队列；达到70分且中文编辑审核通过后才发布，不凑数量。",
+    "lastSuccess": "2026-12-02T06:05:20.637387+00:00"
+  },
+  {
+    "time": "2026-12-02T06:03:40.546213+00:00",
+    "added": 21,
+    "sources": [
+      {
+        "name": "Dezeen",
+        "added": 9,
+        "status": "成功"
+      },
+      {
+        "name": "SocialBeta",
+        "added": 12,
+        "status": "成功"
+      }
+    ],
+    "status": "成功",
+    "targets": {
+      "案例": "5–10",
+      "灵感": "5–10",
+      "趋势": "3–5"
+    },
+    "note": "采集进入候选队列；达到70分且中文编辑审核通过后才发布，不凑数量。",
+    "lastSuccess": "2026-12-02T06:03:40.546213+00:00"
+  },
+  {
+    "time": "2026-12-02T05:23:04.983563+00:00",
+    "added": 0,
+    "sources": [
+      {
+        "name": "Dezeen",
+        "added": 0,
+        "status": "成功"
+      },
+      {
+        "name": "It's Nice That",
+        "status": "失败",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T05:22:51.538181+00:00",
+    "added": 20,
+    "sources": [
+      {
+        "name": "Dezeen",
+        "added": 20,
+        "status": "成功"
+      },
+      {
+        "name": "It's Nice That",
+        "status": "失败",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  }
+]

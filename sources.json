@@ -1,0 +1,160 @@
+[
+  {
+    "name": "Dezeen",
+    "url": "https://www.dezeen.com/feed/",
+    "enabled": true,
+    "mode": "rss",
+    "language": "en",
+    "limit": 30,
+    "include": "installation|exhibition|launch|brand|design|interior|lighting|material|event",
+    "reason": "公开RSS；摘录与媒体外链，精选需中文编辑审核"
+  },
+  {
+    "name": "SocialBeta",
+    "url": "https://socialbeta.com/campaign",
+    "enabled": true,
+    "mode": "links",
+    "language": "zh",
+    "link_pattern": "https://socialbeta.com/campaign/\\d+",
+    "limit": 25,
+    "reason": "公开列表低频发现；仅收录链接到候选，不绕过登录"
+  },
+  {
+    "name": "数英网",
+    "url": "https://www.digitaling.com",
+    "enabled": false,
+    "reason": "未验证稳定RSS/API"
+  },
+  {
+    "name": "广告门",
+    "url": "https://www.adquan.com",
+    "enabled": false,
+    "reason": "未验证稳定RSS/API"
+  },
+  {
+    "name": "TOPYS",
+    "url": "https://www.topys.cn",
+    "enabled": false,
+    "reason": "未验证稳定RSS/API"
+  },
+  {
+    "name": "梅花网",
+    "url": "https://www.meihua.info",
+    "enabled": false,
+    "reason": "未验证稳定RSS/API"
+  },
+  {
+    "name": "活动汪",
+    "url": "https://www.eventwang.cn",
+    "enabled": false,
+    "reason": "未验证公开采集渠道"
+  },
+  {
+    "name": "益闻网",
+    "url": "https://www.yiwenevent.com",
+    "enabled": false,
+    "reason": "渠道与域名待人工核实"
+  },
+  {
+    "name": "小红书",
+    "url": "https://www.xiaohongshu.com",
+    "enabled": false,
+    "reason": "登录限制，手动录入"
+  },
+  {
+    "name": "抖音",
+    "url": "https://www.douyin.com",
+    "enabled": false,
+    "reason": "登录限制，手动录入"
+  },
+  {
+    "name": "微博",
+    "url": "https://weibo.com",
+    "enabled": false,
+    "reason": "手动录入公开链接"
+  },
+  {
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com",
+    "enabled": false,
+    "reason": "手动录入公开视频"
+  },
+  {
+    "name": "Event Marketer",
+    "url": "https://www.eventmarketer.com",
+    "enabled": false,
+    "reason": "采集渠道待验证"
+  },
+  {
+    "name": "BizBash",
+    "url": "https://www.bizbash.com",
+    "enabled": false,
+    "reason": "采集渠道待验证"
+  },
+  {
+    "name": "Campaign",
+    "url": "https://www.campaignlive.com",
+    "enabled": false,
+    "reason": "付费或访问限制待核实"
+  },
+  {
+    "name": "Adweek",
+    "url": "https://www.adweek.com",
+    "enabled": false,
+    "reason": "付费内容不采集"
+  },
+  {
+    "name": "The Drum",
+    "url": "https://www.thedrum.com",
+    "enabled": false,
+    "reason": "采集渠道待验证"
+  },
+  {
+    "name": "Cannes Lions",
+    "url": "https://www.canneslions.com",
+    "enabled": false,
+    "reason": "官方案例手动录入"
+  },
+  {
+    "name": "D&AD",
+    "url": "https://www.dandad.org",
+    "enabled": false,
+    "reason": "官方案例手动录入"
+  },
+  {
+    "name": "Behance",
+    "url": "https://www.behance.net",
+    "enabled": false,
+    "reason": "版权与API待确认"
+  },
+  {
+    "name": "designboom",
+    "url": "https://www.designboom.com",
+    "enabled": false,
+    "reason": "渠道待验证"
+  },
+  {
+    "name": "ArchDaily",
+    "url": "https://www.archdaily.com",
+    "enabled": false,
+    "reason": "渠道待验证"
+  },
+  {
+    "name": "It's Nice That",
+    "url": "https://www.itsnicethat.com",
+    "enabled": false,
+    "reason": "旧RSS返回404，禁用"
+  },
+  {
+    "name": "Creative Boom",
+    "url": "https://www.creativeboom.com/feed/",
+    "enabled": false,
+    "reason": "403，不绕过"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com",
+    "enabled": false,
+    "reason": "不绕过登录与反爬"
+  }
+]
