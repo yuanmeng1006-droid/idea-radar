@@ -27,11 +27,11 @@ sources.json列出已验证渠道和手动渠道。仅Dezeen RSS、SocialBeta公
 
 ## 09:00定时与部署
 
-`.github/workflows/update.yml`：每日UTC01:00 / 北京09:00采集，支持手动触发，GitHub计划可能延迟。需你授权创建或上传仓库、开启Actions及工作流写权限。尚未配置远程账号，定时未实际启用。
+`.github/workflows/update.yml`：每日UTC01:00 / 北京09:00采集，支持手动触发，GitHub计划可能延迟。需你授权创建或上传仓库、开启Actions及工作流写权限。已于2026-12-02授权并启用；首次云端采集与部署运行成功。
 
 `.github/workflows/pages.yml`：准备好Pages部署，仓库Settings > Pages选择GitHub Actions；首次部署需你确认公开范围。只上传站点和内容数据，不上传个人备份。更新工作流已包含Pages部署步骤，因此无需依赖机器人提交再次触发push；启用前须先配置Pages。
 
-本地定时可使用 `crontab -e` 添加 `0 9 * * * cd /项目绝对路径 && /usr/bin/python3 scripts/update.py`。电脑须开机联网，系统时区须Asia/Shanghai；默认不修改你的系统定时任务。云端Actions不需要电脑开机。无API密钥；GitHub费用取决于账号额度。未启用付费服务或公开部署。
+本地定时可使用 `crontab -e` 添加 `0 9 * * * cd /项目绝对路径 && /usr/bin/python3 scripts/update.py`。电脑须开机联网，系统时区须Asia/Shanghai；默认不修改你的系统定时任务。云端Actions不需要电脑开机。无API密钥；GitHub费用取决于账号额度。未启用付费服务。公开网站：https://yuanmeng1006-droid.github.io/idea-radar/ 。
 
 ## 测试与维护
 
